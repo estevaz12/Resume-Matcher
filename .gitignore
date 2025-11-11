@@ -43,6 +43,9 @@ htmlcov/
 # Local instance or config files specific to backend
 instance/
 .env # Backend specific environment variables
+test_resumes/
+*.zip
+*.xlsx
 
 # cursor related files
 .cursor/
